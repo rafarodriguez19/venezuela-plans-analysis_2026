@@ -1,0 +1,148 @@
+spread,regime,theta,wacc
+0.04,Managed float,0,0.11556
+0.04,Dollarized: 15% of spread is currency risk,0.15,0.108576
+0.04,Dollarized: 30% of spread is currency risk,0.3,0.101592
+0.0425,Managed float,0,0.11846999999999999
+0.0425,Dollarized: 15% of spread is currency risk,0.15,0.1110495
+0.0425,Dollarized: 30% of spread is currency risk,0.3,0.103629
+0.045,Managed float,0,0.12138
+0.045,Dollarized: 15% of spread is currency risk,0.15,0.11352299999999999
+0.045,Dollarized: 30% of spread is currency risk,0.3,0.105666
+0.0475,Managed float,0,0.12429
+0.0475,Dollarized: 15% of spread is currency risk,0.15,0.11599649999999999
+0.0475,Dollarized: 30% of spread is currency risk,0.3,0.10770299999999998
+0.05,Managed float,0,0.1272
+0.05,Dollarized: 15% of spread is currency risk,0.15,0.11846999999999999
+0.05,Dollarized: 30% of spread is currency risk,0.3,0.10973999999999999
+0.052500000000000005,Managed float,0,0.13011
+0.052500000000000005,Dollarized: 15% of spread is currency risk,0.15,0.1209435
+0.052500000000000005,Dollarized: 30% of spread is currency risk,0.3,0.111777
+0.055,Managed float,0,0.13302
+0.055,Dollarized: 15% of spread is currency risk,0.15,0.123417
+0.055,Dollarized: 30% of spread is currency risk,0.3,0.113814
+0.0575,Managed float,0,0.13593
+0.0575,Dollarized: 15% of spread is currency risk,0.15,0.1258905
+0.0575,Dollarized: 30% of spread is currency risk,0.3,0.11585099999999998
+0.06,Managed float,0,0.13884
+0.06,Dollarized: 15% of spread is currency risk,0.15,0.12836399999999998
+0.06,Dollarized: 30% of spread is currency risk,0.3,0.11788799999999999
+0.0625,Managed float,0,0.14175
+0.0625,Dollarized: 15% of spread is currency risk,0.15,0.1308375
+0.0625,Dollarized: 30% of spread is currency risk,0.3,0.11992499999999998
+0.065,Managed float,0,0.14466
+0.065,Dollarized: 15% of spread is currency risk,0.15,0.13331099999999999
+0.065,Dollarized: 30% of spread is currency risk,0.3,0.12196199999999999
+0.0675,Managed float,0,0.14756999999999998
+0.0675,Dollarized: 15% of spread is currency risk,0.15,0.1357845
+0.0675,Dollarized: 30% of spread is currency risk,0.3,0.12399899999999998
+0.07,Managed float,0,0.15048
+0.07,Dollarized: 15% of spread is currency risk,0.15,0.138258
+0.07,Dollarized: 30% of spread is currency risk,0.3,0.126036
+0.07250000000000001,Managed float,0,0.15339
+0.07250000000000001,Dollarized: 15% of spread is currency risk,0.15,0.1407315
+0.07250000000000001,Dollarized: 30% of spread is currency risk,0.3,0.128073
+0.07500000000000001,Managed float,0,0.1563
+0.07500000000000001,Dollarized: 15% of spread is currency risk,0.15,0.14320499999999997
+0.07500000000000001,Dollarized: 30% of spread is currency risk,0.3,0.13011
+0.0775,Managed float,0,0.15920999999999996
+0.0775,Dollarized: 15% of spread is currency risk,0.15,0.1456785
+0.0775,Dollarized: 30% of spread is currency risk,0.3,0.132147
+0.08,Managed float,0,0.16212
+0.08,Dollarized: 15% of spread is currency risk,0.15,0.148152
+0.08,Dollarized: 30% of spread is currency risk,0.3,0.134184
+0.0825,Managed float,0,0.16503
+0.0825,Dollarized: 15% of spread is currency risk,0.15,0.1506255
+0.0825,Dollarized: 30% of spread is currency risk,0.3,0.13622099999999998
+0.08499999999999999,Managed float,0,0.16794
+0.08499999999999999,Dollarized: 15% of spread is currency risk,0.15,0.15309899999999999
+0.08499999999999999,Dollarized: 30% of spread is currency risk,0.3,0.138258
+0.0875,Managed float,0,0.17084999999999997
+0.0875,Dollarized: 15% of spread is currency risk,0.15,0.15557249999999997
+0.0875,Dollarized: 30% of spread is currency risk,0.3,0.14029499999999998
+0.09,Managed float,0,0.17376
+0.09,Dollarized: 15% of spread is currency risk,0.15,0.15804599999999996
+0.09,Dollarized: 30% of spread is currency risk,0.3,0.142332
+0.0925,Managed float,0,0.17667
+0.0925,Dollarized: 15% of spread is currency risk,0.15,0.16051949999999998
+0.0925,Dollarized: 30% of spread is currency risk,0.3,0.14436899999999997
+0.095,Managed float,0,0.17958000000000002
+0.095,Dollarized: 15% of spread is currency risk,0.15,0.162993
+0.095,Dollarized: 30% of spread is currency risk,0.3,0.14640599999999998
+0.0975,Managed float,0,0.18248999999999999
+0.0975,Dollarized: 15% of spread is currency risk,0.15,0.1654665
+0.0975,Dollarized: 30% of spread is currency risk,0.3,0.148443
+0.1,Managed float,0,0.1854
+0.1,Dollarized: 15% of spread is currency risk,0.15,0.16794
+0.1,Dollarized: 30% of spread is currency risk,0.3,0.15047999999999997
+0.10250000000000001,Managed float,0,0.18830999999999998
+0.10250000000000001,Dollarized: 15% of spread is currency risk,0.15,0.1704135
+0.10250000000000001,Dollarized: 30% of spread is currency risk,0.3,0.15251699999999999
+0.10500000000000001,Managed float,0,0.19122
+0.10500000000000001,Dollarized: 15% of spread is currency risk,0.15,0.172887
+0.10500000000000001,Dollarized: 30% of spread is currency risk,0.3,0.15455399999999997
+0.10750000000000001,Managed float,0,0.19413
+0.10750000000000001,Dollarized: 15% of spread is currency risk,0.15,0.1753605
+0.10750000000000001,Dollarized: 30% of spread is currency risk,0.3,0.15659099999999998
+0.11000000000000001,Managed float,0,0.19704000000000002
+0.11000000000000001,Dollarized: 15% of spread is currency risk,0.15,0.177834
+0.11000000000000001,Dollarized: 30% of spread is currency risk,0.3,0.158628
+0.11249999999999999,Managed float,0,0.19994999999999996
+0.11249999999999999,Dollarized: 15% of spread is currency risk,0.15,0.18030749999999998
+0.11249999999999999,Dollarized: 30% of spread is currency risk,0.3,0.16066499999999997
+0.11499999999999999,Managed float,0,0.20285999999999998
+0.11499999999999999,Dollarized: 15% of spread is currency risk,0.15,0.18278099999999997
+0.11499999999999999,Dollarized: 30% of spread is currency risk,0.3,0.16270199999999999
+0.1175,Managed float,0,0.20576999999999995
+0.1175,Dollarized: 15% of spread is currency risk,0.15,0.18525449999999996
+0.1175,Dollarized: 30% of spread is currency risk,0.3,0.16473899999999997
+0.12,Managed float,0,0.20867999999999998
+0.12,Dollarized: 15% of spread is currency risk,0.15,0.18772799999999998
+0.12,Dollarized: 30% of spread is currency risk,0.3,0.16677599999999998
+0.1225,Managed float,0,0.21158999999999997
+0.1225,Dollarized: 15% of spread is currency risk,0.15,0.19020149999999997
+0.1225,Dollarized: 30% of spread is currency risk,0.3,0.168813
+0.125,Managed float,0,0.21450000000000002
+0.125,Dollarized: 15% of spread is currency risk,0.15,0.19267499999999996
+0.125,Dollarized: 30% of spread is currency risk,0.3,0.17084999999999997
+0.1275,Managed float,0,0.21741
+0.1275,Dollarized: 15% of spread is currency risk,0.15,0.19514849999999995
+0.1275,Dollarized: 30% of spread is currency risk,0.3,0.172887
+0.13,Managed float,0,0.22032
+0.13,Dollarized: 15% of spread is currency risk,0.15,0.19762199999999996
+0.13,Dollarized: 30% of spread is currency risk,0.3,0.174924
+0.1325,Managed float,0,0.22322999999999998
+0.1325,Dollarized: 15% of spread is currency risk,0.15,0.20009549999999998
+0.1325,Dollarized: 30% of spread is currency risk,0.3,0.17696099999999998
+0.135,Managed float,0,0.22614
+0.135,Dollarized: 15% of spread is currency risk,0.15,0.202569
+0.135,Dollarized: 30% of spread is currency risk,0.3,0.178998
+0.1375,Managed float,0,0.22905
+0.1375,Dollarized: 15% of spread is currency risk,0.15,0.20504250000000002
+0.1375,Dollarized: 30% of spread is currency risk,0.3,0.181035
+0.14,Managed float,0,0.23196
+0.14,Dollarized: 15% of spread is currency risk,0.15,0.20751599999999998
+0.14,Dollarized: 30% of spread is currency risk,0.3,0.18307199999999998
+0.14250000000000002,Managed float,0,0.23487
+0.14250000000000002,Dollarized: 15% of spread is currency risk,0.15,0.2099895
+0.14250000000000002,Dollarized: 30% of spread is currency risk,0.3,0.18510899999999997
+0.145,Managed float,0,0.23777999999999996
+0.145,Dollarized: 15% of spread is currency risk,0.15,0.21246299999999999
+0.145,Dollarized: 30% of spread is currency risk,0.3,0.18714599999999998
+0.1475,Managed float,0,0.24068999999999996
+0.1475,Dollarized: 15% of spread is currency risk,0.15,0.21493649999999992
+0.1475,Dollarized: 30% of spread is currency risk,0.3,0.18918299999999996
+0.15,Managed float,0,0.24359999999999998
+0.15,Dollarized: 15% of spread is currency risk,0.15,0.21741
+0.15,Dollarized: 30% of spread is currency risk,0.3,0.19121999999999997
+0.1525,Managed float,0,0.24651
+0.1525,Dollarized: 15% of spread is currency risk,0.15,0.21988349999999995
+0.1525,Dollarized: 30% of spread is currency risk,0.3,0.19325699999999998
+0.155,Managed float,0,0.24941999999999998
+0.155,Dollarized: 15% of spread is currency risk,0.15,0.22235699999999997
+0.155,Dollarized: 30% of spread is currency risk,0.3,0.19529399999999997
+0.1575,Managed float,0,0.25233
+0.1575,Dollarized: 15% of spread is currency risk,0.15,0.2248305
+0.1575,Dollarized: 30% of spread is currency risk,0.3,0.19733099999999998
+0.16,Managed float,0,0.25524
+0.16,Dollarized: 15% of spread is currency risk,0.15,0.22730399999999998
+0.16,Dollarized: 30% of spread is currency risk,0.3,0.19936799999999996
